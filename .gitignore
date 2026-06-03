@@ -1,1 +1,78 @@
+# ==========================================
+# Eclipse Specific Files and Directories
+# ==========================================
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.ninja_deps
+.ninja_log
+
+# Eclipse project files (if you want to ignore them completely)
+.project
+.classpath
+.settings/
+.factorypath
+
+# External tool builders
+.externalToolBuilders/
+
+# Locality values (such as embedded ant tasks)
+.launch
+
+# CDT-specific
+.cproject
+
+# PDT-specific
+.buildpath
+
+# Java scratchpad
+.jpage
+
+# target-platform
+.target
+
+# ==========================================
+# Java & Build Tool Outputs
+# ==========================================
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files (Zipped archives)
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# ==========================================
+# Build Tools (Uncomment if you use Maven or Gradle)
+# ==========================================
+# Maven
 target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+# .gradle/
+# build/
